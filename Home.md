@@ -55,7 +55,7 @@ After you click on `Build now` the APK file should be built once again before be
 - Log in on "https://live.relution.io"
 - Go to "Apps > App Store"
 - You should see an app named "Jenkins Android test"
-- The app has a version in `Development` which has version code that matches the Jenkins job's build number
+- The app has a version in `Development` whose version code matches the Jenkins job's build number
 
 You can now repeat the build on Jenkins as many times as needed. You should get a new version in the store each time, with older versions bing moved to the archive.
 
