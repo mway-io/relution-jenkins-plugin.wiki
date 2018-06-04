@@ -57,6 +57,6 @@ After you click on `Build now` the APK file should be built once again before be
 - You should see an app named "Jenkins Android test"
 - The app has a version in `Development` whose version code matches the Jenkins job's build number
 
-You can now repeat the build on Jenkins as many times as needed. You should get a new version in the store each time, with older versions bing moved to the archive.
+You can now repeat the build on Jenkins as many times as needed. You should get a new version in the store each time, with older versions being moved to the archive.
 
 This is the general setup needed to publish a build job's artifact(s) to a Relution store. To use it with your own project, replace the repository URL with your own and configure whichever build steps are needed to build your app. Make sure you update "Files to deploy" to point to the correct build artifact.
